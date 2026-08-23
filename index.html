@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+>
+</head>
+<body>
+   <!-- NAVIGATION BAR -->
+<!-- NAVIGATION BAR --><!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Veritas Watch Co. | Timeless Craftsmanship</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============ ANNOUNCEMENT BAR ============ -->
+  <div class="announcement-bar">
+    Free shipping across Pakistan &nbsp;•&nbsp; 7-day easy returns
+  </div>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#" class="logo">
+        VERITAS
+        <span>WATCH CO.</span>
+      </a>
+
+      <nav class="main-nav" id="main-nav">
+        <a href="#home">Home</a>
+        <a href="#men">Men</a>
+        <a href="#women">Women</a>
+        <a href="#collections">Collections</a>
+        <a href="#new-arrivals">New Arrivals</a>
+        <a href="#about">About</a>
+      </nav>
+
+      <div class="header-icons">
+        <button class="icon-btn" aria-label="Search">
+          <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        </button>
+        <button class="icon-btn" aria-label="Wishlist">
+          <svg viewBox="0 0 24 24"><path d="M12 21s-7.5-4.6-10-9.1C.5 8.4 2.4 5 6 5c2 0 3.5 1.1 4.4 2.6C11.3 6.1 12.8 5 14.8 5c3.6 0 5.5 3.4 4 6.9C19.5 16.4 12 21 12 21z"/></svg>
+        </button>
+        <button class="icon-btn cart-btn" aria-label="Cart">
+          <svg viewBox="0 0 24 24"><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/><path d="M2.5 3h2.5l2.2 11.4A2 2 0 0 0 9.1 16h8.4a2 2 0 0 0 2-1.6L21.5 7H6"/></svg>
+          <span class="cart-count">0</span>
+        </button>
+        <button class="menu-toggle" id="menu-toggle" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="home">
+    <div class="hero-text">
+      <p class="hero-eyebrow">Designed in Switzerland.<br>Made for a lifetime.</p>
+      <h1>Timeless<br>Craftsmanship.</h1>
+      <a href="#collections" class="btn btn-outline">Explore Collection</a>
+    </div>
+
+    <div class="hero-image">
+      <div class="placeholder-image watch-photo" data-label="Hero product photo — 1000×1000px"></div>
+    </div>
+
+    <div class="hero-dots">
+      <button class="dot active" aria-label="Slide 1"></button>
+      <button class="dot" aria-label="Slide 2"></button>
+      <button class="dot" aria-label="Slide 3"></button>
+    </div>
+  </section>
+
+  <!-- ============ FEATURED COLLECTION ============ -->
+  <section class="section" id="collections">
+    <h2 class="section-title">Featured Collection</h2>
+
+    <div class="product-carousel">
+      <button class="carousel-arrow left" aria-label="Previous">&larr;</button>
+
+      <div class="product-grid" id="featured-grid">
+        <!-- Product cards are injected here by script.js -->
+      </div>
+
+      <button class="carousel-arrow right" aria-label="Next">&rarr;</button>
+    </div>
+  </section>
+
+  <!-- ============ CATEGORY BANNERS ============ -->
+  <section class="category-banners">
+    <a href="#men" class="category-card">
+      <div class="placeholder-image" data-label="Men lifestyle photo"></div>
+      <div class="category-label">
+        <span class="category-title">Men</span>
+        <span class="category-sub">Classic timepieces</span>
+        <span class="category-link">Explore &rarr;</span>
+      </div>
+    </a>
+    <a href="#women" class="category-card">
+      <div class="placeholder-image" data-label="Women lifestyle photo"></div>
+      <div class="category-label">
+        <span class="category-title">Women</span>
+        <span class="category-sub">Elegant designs</span>
+        <span class="category-link">Explore &rarr;</span>
+      </div>
+    </a>
+    <a href="#automatic" class="category-card">
+      <div class="placeholder-image" data-label="Automatic movement photo"></div>
+      <div class="category-label">
+        <span class="category-title">Automatic</span>
+        <span class="category-sub">Precision mechanics</span>
+        <span class="category-link">Explore &rarr;</span>
+      </div>
+    </a>
+    <a href="#new-arrivals" class="category-card">
+      <div class="placeholder-image" data-label="New arrivals photo"></div>
+      <div class="category-label">
+        <span class="category-title">New Arrivals</span>
+        <span class="category-sub">Discover what's new</span>
+        <span class="category-link">Explore &rarr;</span>
+      </div>
+    </a>
+  </section>
+
+  <!-- ============ BRAND STORY ============ -->
+  <section class="story" id="about">
+    <div class="story-text">
+      <p class="story-eyebrow">Our Story</p>
+      <h2>More than a watch.<br>A legacy of time.</h2>
+      <p class="story-body">
+        We combine traditional watchmaking with modern innovation to create
+        timepieces that last generations.
+      </p>
+      <a href="#" class="btn btn-outline-dark">Learn Our Story</a>
+    </div>
+    <div class="story-image">
+      <div class="placeholder-image watch-photo" data-label="Brand story photo"></div>
+    </div>
+  </section>
+
+  <!-- ============ BEST SELLERS ============ -->
+  <section class="section" id="new-arrivals">
+    <h2 class="section-title">Best Sellers</h2>
+    <div class="product-grid" id="bestsellers-grid">
+      <!-- Product cards are injected here by script.js -->
+    </div>
+  </section>
+
+  <!-- ============ TRUST BADGES ============ -->
+  <section class="trust-badges">
+    <div class="badge">
+      <svg viewBox="0 0 24 24"><path d="M12 2 3 6v6c0 5 3.8 9.4 9 10 5.2-.6 9-5 9-10V6l-9-4z"/><path d="m9 12 2 2 4-4"/></svg>
+      <div>
+        <strong>Authentic Quality</strong>
+        <span>100% original watches</span>
+      </div>
+    </div>
+    <div class="badge">
+      <svg viewBox="0 0 24 24"><rect x="1" y="6" width="14" height="11"/><path d="M15 9h4l3 3v5h-7z"/><circle cx="6" cy="19" r="1.6"/><circle cx="17.5" cy="19" r="1.6"/></svg>
+      <div>
+        <strong>Secure Delivery</strong>
+        <span>Nationwide shipping</span>
+      </div>
+    </div>
+    <div class="badge">
+      <svg viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/></svg>
+      <div>
+        <strong>Easy Returns</strong>
+        <span>7-day easy returns</span>
+      </div>
+    </div>
+    <div class="badge">
+      <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="6"/><path d="M8.2 13.5 6 22l6-3 6 3-2.2-8.5"/></svg>
+      <div>
+        <strong>Warranty</strong>
+        <span>3 year warranty</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOLLOW THE JOURNEY (gallery) ============ -->
+  <section class="journey">
+    <h2 class="section-title">Follow The Journey</h2>
+    <div class="journey-strip">
+      <div class="placeholder-image" data-label="Instagram photo 1"></div>
+      <div class="placeholder-image" data-label="Instagram photo 2"></div>
+      <div class="placeholder-image" data-label="Instagram photo 3"></div>
+      <div class="placeholder-image" data-label="Instagram photo 4"></div>
+      <div class="placeholder-image" data-label="Instagram photo 5"></div>
+      <div class="placeholder-image" data-label="Instagram photo 6"></div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="#" class="logo">
+          VERITAS
+          <span>WATCH CO.</span>
+        </a>
+        <div class="social-icons">
+          <a href="#" aria-label="Facebook">f</a>
+          <a href="#" aria-label="Instagram">ig</a>
+          <a href="#" aria-label="TikTok">tt</a>
+          <a href="#" aria-label="Pinterest">p</a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h3>Shop</h3>
+        <a href="#men">Men</a>
+        <a href="#women">Women</a>
+        <a href="#collections">Collections</a>
+        <a href="#new-arrivals">New Arrivals</a>
+        <a href="#">Best Sellers</a>
+      </div>
+
+      <div class="footer-col">
+        <h3>Company</h3>
+        <a href="#about">About Us</a>
+        <a href="#">Our Story</a>
+        <a href="#">Careers</a>
+        <a href="#">Blog</a>
+      </div>
+
+      <div class="footer-col">
+        <h3>Customer Care</h3>
+        <a href="#">FAQ</a>
+        <a href="#">Shipping</a>
+        <a href="#">Returns</a>
+        <a href="#">Warranty</a>
+        <a href="#">Track Order</a>
+      </div>
+
+      <div class="footer-col newsletter">
+        <h3>Newsletter</h3>
+        <p>Subscribe and get 10% off your first order.</p>
+        <form class="newsletter-form" id="newsletter-form">
+          <input type="email" placeholder="Enter your email" required />
+          <button type="submit" aria-label="Subscribe">&rarr;</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 Veritas Watch Co. All Rights Reserved.</p>
+      <div class="payment-icons">
+        <span>VISA</span>
+        <span>Mastercard</span>
+        <span>EasyPaisa</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+</body>
+</html>
